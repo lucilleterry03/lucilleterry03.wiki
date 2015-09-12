@@ -7,8 +7,11 @@ As long as there have been opportunities, there have been fraudsters.
 Today, in an increasingly interconnected world, digital technologies that enable business to be conducted in the wink of an eye also help disguise the identities and machinations of the people conducting that business, thereby enabling fraud to become vastly more sophisticated and pervasive. Likewise, fraud’s impact — on businesses, stakeholders and entire economies — has similarly magnified.
 
 According to the Association of Certified Fraud Examiners (ACFE), fraud includes:
+
 1.	Corruption (such as conflicts of interest and bribery)
+
 2.	Asset misappropriation (through theft or illegal diversions of cash or other assets)
+
 3.	Financial statement fraud (such as asset/revenue overstatement or understatement)
 
 In its 2014 ACFE survey*, the association estimated that the typical organization loses 5 percent of its revenues every year to fraud, with an average cost per incident of $145,000 among all cases reported. The global loss in 2013 approached $3.7 trillion.
